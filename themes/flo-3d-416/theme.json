@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "name": "Flo 3D · 4.16",
-  "author": "Flo skin project",
-  "version": "4.16.0",
-  "description": "待机吹泡泡、绕圈眩晕、连戳问号和叹气、打盹气泡、设计与调试。",
+  "name": "Flo 3D · 4.17",
+  "author": "LeaflowNET",
+  "version": "4.17.0",
+  "description": "新增晒太阳发芽与月夜萤火彩蛋。待机吹泡泡、绕圈眩晕、连戳问号和叹气、打盹气泡、设计与调试。",
   "customization": {
     "petTint": false
   },
@@ -133,6 +133,14 @@
     {
       "file": "idle-curious-spark.svg",
       "duration": 10000
+    },
+    {
+      "file": "sun-bloom.svg",
+      "duration": 3500
+    },
+    {
+      "file": "moon-firefly.svg",
+      "duration": 3500
     }
   ],
   "timings": {
@@ -182,9 +190,11 @@
     "double": {
       "files": [
         "react-double.svg",
-        "react-double-wave.svg"
+        "react-double-wave.svg",
+        "sun-bloom.svg",
+        "moon-firefly.svg"
       ],
-      "duration": 2400
+      "duration": 3500
     },
     "annoyed": {
       "file": "react-annoyed.svg",
@@ -219,6 +229,7 @@
       "idle-look.svg",
       "idle-reading.svg",
       "juggling.svg",
+      "moon-firefly.svg",
       "notification.svg",
       "react-annoyed.svg",
       "react-double-wave.svg",
@@ -227,6 +238,7 @@
       "react-right.svg",
       "roam.svg",
       "sleeping.svg",
+      "sun-bloom.svg",
       "sweeping.svg",
       "thinking.svg",
       "typing.svg",

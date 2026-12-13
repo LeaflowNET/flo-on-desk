@@ -1,7 +1,9 @@
 # Flo 2D · Pixel
 
-打开 preview.html 预览全部 31 段动作。将 flo-pixel-final 文件夹放在 %APPDATA%\clawd-on-desk\themes 下，再在 Clawd 设置中选择此主题。
+作者与版权所有人 LeaflowNET · 版本 4.1.0。本主题支持普通模式、跟随、漫步、拖拽及完整睡眠序列，不含迷你模式与原版专用配饰。许可见 LICENSE。
 
-普通待机时，两三次快速点击后停手，Clawd 会随机播放烦躁或侧看。四次快速点击进入另一组回应。工作、漫步、勿扰时不会触发烦躁。绕眼睛中心同向两圈触发眩晕。
+将 flo-pixel-final 放到 %APPDATA%\clawd-on-desk\themes 下，或在 Clawd 设置中导入单款主题 ZIP。打开 preview.html 可以查看全部 33 段动画。
 
-不含迷你模式、原版专用配饰和彩蛋。设计、调试和爱心眼依赖应用事件。参考 https://leaflow.net/mascot/ 与 https://github.com/rullerzhou-afk/clawd-on-desk 。
+普通待机时，快速点击四次有机会触发「晒太阳发芽」或「月夜萤火」。空闲随机动作也可能选中它。无需配饰。要直接看，打开预览中的「彩蛋」并点重播。
+
+形象参考 https://leaflow.net/mascot/ ，交互参考 https://github.com/rullerzhou-afk/clawd-on-desk 。

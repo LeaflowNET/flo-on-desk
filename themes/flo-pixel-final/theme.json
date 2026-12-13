@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "name": "Flo 2D · Pixel",
-  "author": "Flo skin project",
-  "version": "4.0.1",
-  "description": "待机吹泡泡、绕圈眩晕、连戳问号和叹气、打盹气泡、设计与调试。",
+  "author": "LeaflowNET",
+  "version": "4.1.0",
+  "description": "新增晒太阳发芽与月夜萤火彩蛋。待机吹泡泡、绕圈眩晕、连戳问号和叹气、打盹气泡、设计与调试。",
   "customization": {
     "petTint": false
   },
@@ -130,6 +130,14 @@
     {
       "file": "idle-spark.svg",
       "duration": 8000
+    },
+    {
+      "file": "sun-bloom.svg",
+      "duration": 3600
+    },
+    {
+      "file": "moon-firefly.svg",
+      "duration": 3600
     }
   ],
   "timings": {
@@ -188,7 +196,9 @@
     "double": {
       "files": [
         "react-double.svg",
-        "react-double-turn.svg"
+        "react-double-turn.svg",
+        "sun-bloom.svg",
+        "moon-firefly.svg"
       ],
       "duration": 3600
     }
@@ -256,6 +266,7 @@
       "idle-look.svg",
       "idle-spark.svg",
       "juggling.svg",
+      "moon-firefly.svg",
       "notification.svg",
       "react-annoyed.svg",
       "react-double-turn.svg",
@@ -266,6 +277,7 @@
       "reading.svg",
       "roam.svg",
       "sleeping.svg",
+      "sun-bloom.svg",
       "sweeping.svg",
       "thinking.svg",
       "typing.svg",
