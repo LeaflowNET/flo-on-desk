@@ -1,0 +1,280 @@
+{
+  "schemaVersion": 1,
+  "name": "Flo 3D · 4.16",
+  "author": "Flo skin project",
+  "version": "4.16.0",
+  "description": "待机吹泡泡、绕圈眩晕、连戳问号和叹气、打盹气泡、设计与调试。",
+  "customization": {
+    "petTint": false
+  },
+  "viewBox": {
+    "x": 0,
+    "y": 0,
+    "width": 512,
+    "height": 512
+  },
+  "layout": {
+    "contentBox": {
+      "x": 87,
+      "y": 40,
+      "width": 338,
+      "height": 438
+    },
+    "centerX": 256,
+    "baselineY": 478,
+    "visibleHeightRatio": 0.92,
+    "baselineBottomRatio": 0.05
+  },
+  "eyeTracking": {
+    "enabled": true,
+    "states": [
+      "idle"
+    ],
+    "eyeRatioX": 0.49422,
+    "eyeRatioY": 0.67430656,
+    "maxOffset": 32,
+    "trackingLayers": {
+      "eyes": {
+        "ids": [
+          "eyes-js"
+        ],
+        "maxOffset": 30,
+        "ease": 0.34
+      },
+      "head": {
+        "ids": [
+          "head-gaze"
+        ],
+        "maxOffset": 18,
+        "ease": 0.14
+      },
+      "body": {
+        "ids": [
+          "body-js"
+        ],
+        "maxOffset": 0.5,
+        "ease": 0.18
+      }
+    },
+    "ids": {
+      "eyes": "eyes-js",
+      "body": "body-js",
+      "shadow": "shadow-js",
+      "dozeEyes": "eyes-doze"
+    }
+  },
+  "states": {
+    "idle": [
+      "idle-follow.svg"
+    ],
+    "thinking": [
+      "thinking.svg"
+    ],
+    "working": [
+      "typing.svg"
+    ],
+    "juggling": [
+      "headphones.svg"
+    ],
+    "attention": [
+      "attention.svg"
+    ],
+    "notification": [
+      "notification.svg"
+    ],
+    "error": [
+      "error.svg"
+    ],
+    "sweeping": [
+      "sweeping.svg"
+    ],
+    "carrying": [
+      "carrying.svg"
+    ],
+    "sleeping": [
+      "sleeping.svg"
+    ],
+    "waking": [
+      "waking.svg"
+    ],
+    "roam": [
+      "roam.svg"
+    ],
+    "yawning": [
+      "yawning.svg"
+    ],
+    "dozing": [
+      "dozing.svg"
+    ],
+    "collapsing": [
+      "collapsing.svg"
+    ],
+    "dizzy": [
+      "dizzy.svg"
+    ]
+  },
+  "sleepSequence": {
+    "mode": "full"
+  },
+  "idleAnimations": [
+    {
+      "file": "idle-look.svg",
+      "duration": 6500
+    },
+    {
+      "file": "idle-bubble.svg",
+      "duration": 11000,
+      "mirrorOnRightSide": true
+    },
+    {
+      "file": "idle-reading.svg",
+      "duration": 14000
+    },
+    {
+      "file": "idle-curious-spark.svg",
+      "duration": 10000
+    }
+  ],
+  "timings": {
+    "mouseIdleTimeout": 8000,
+    "mouseSleepTimeout": 60000,
+    "deepSleepTimeout": 600000,
+    "yawnDuration": 3000,
+    "collapseDuration": 1200,
+    "wakeDuration": 1500,
+    "minDisplay": {
+      "thinking": 1000,
+      "attention": 4000,
+      "notification": 5000
+    },
+    "autoReturn": {
+      "dizzy": 6000,
+      "attention": 4000,
+      "notification": 5000
+    }
+  },
+  "hitBoxes": {
+    "default": {
+      "x": 153.15,
+      "y": 220.45,
+      "w": 207.4,
+      "h": 260.1
+    },
+    "sleeping": {
+      "x": 154,
+      "y": 241.7,
+      "w": 204,
+      "h": 236.3
+    }
+  },
+  "sleepingHitboxFiles": [
+    "sleeping.svg"
+  ],
+  "reactions": {
+    "clickLeft": {
+      "file": "react-left.svg",
+      "duration": 2200
+    },
+    "clickRight": {
+      "file": "react-right.svg",
+      "duration": 2200
+    },
+    "double": {
+      "files": [
+        "react-double.svg",
+        "react-double-wave.svg"
+      ],
+      "duration": 2400
+    },
+    "annoyed": {
+      "file": "react-annoyed.svg",
+      "duration": 3500
+    },
+    "drag": {
+      "file": "flo-drag.svg",
+      "fileLeft": "flo-drag.svg",
+      "fileRight": "flo-drag.svg"
+    }
+  },
+  "miniMode": {
+    "supported": false
+  },
+  "rendering": {
+    "objectChannelFiles": [
+      "attention.svg",
+      "building.svg",
+      "carrying.svg",
+      "collapsing.svg",
+      "debugger.svg",
+      "designing.svg",
+      "dizzy.svg",
+      "dozing.svg",
+      "error.svg",
+      "flo-drag.svg",
+      "headphones.svg",
+      "heart-eyes.svg",
+      "idle-bubble.svg",
+      "idle-curious-spark.svg",
+      "idle-follow.svg",
+      "idle-look.svg",
+      "idle-reading.svg",
+      "juggling.svg",
+      "notification.svg",
+      "react-annoyed.svg",
+      "react-double-wave.svg",
+      "react-double.svg",
+      "react-left.svg",
+      "react-right.svg",
+      "roam.svg",
+      "sleeping.svg",
+      "sweeping.svg",
+      "thinking.svg",
+      "typing.svg",
+      "waking.svg",
+      "yawning.svg"
+    ]
+  },
+  "workingTiers": [
+    {
+      "minSessions": 3,
+      "file": "building.svg"
+    },
+    {
+      "minSessions": 2,
+      "file": "headphones.svg"
+    },
+    {
+      "minSessions": 1,
+      "file": "typing.svg"
+    }
+  ],
+  "jugglingTiers": [
+    {
+      "minSessions": 2,
+      "file": "juggling.svg"
+    },
+    {
+      "minSessions": 1,
+      "file": "headphones.svg"
+    }
+  ],
+  "roamFlipAssets": false,
+  "displayHintMap": {
+    "claude-design": "designing.svg",
+    "clawd-working-building.svg": "building.svg",
+    "clawd-working-typing.svg": "typing.svg",
+    "clawd-headphones-groove.svg": "headphones.svg",
+    "clawd-working-juggling.svg": "juggling.svg",
+    "clawd-working-conducting.svg": "juggling.svg",
+    "clawd-idle-reading.svg": "idle-reading.svg",
+    "clawd-idle-bubble.svg": "idle-bubble.svg",
+    "clawd-working-debugger.svg": "debugger.svg",
+    "clawd-working-thinking.svg": "thinking.svg"
+  },
+  "completionVisualMap": {
+    "claude-design": "heart-eyes.svg"
+  },
+  "updateVisuals": {
+    "checking": "debugger.svg"
+  }
+}
