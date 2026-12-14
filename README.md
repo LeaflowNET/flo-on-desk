@@ -4,10 +4,14 @@
 
 | 皮肤 | 版本 | 下载 |
 | --- | --- | --- |
-| Flo 2D · Pixel | 4.1.0 | [Flo-2D.zip](https://github.com/LeaflowNET/flo-on-desk/releases/download/v1.1.0/Flo-2D.zip) |
-| Flo 3D | 4.17.0 | [Flo-3D.zip](https://github.com/LeaflowNET/flo-on-desk/releases/download/v1.1.0/Flo-3D.zip) |
+| Flo 2D · Pixel | 4.1.1 | [Flo-2D.zip](https://github.com/LeaflowNET/flo-on-desk/releases/latest/download/Flo-2D.zip) |
+| Flo 3D | 4.17.1 | [Flo-3D.zip](https://github.com/LeaflowNET/flo-on-desk/releases/latest/download/Flo-3D.zip) |
 
-[逐个查看全部 66 张动作演示](#动作图鉴) · [下载 v1.0.0](https://github.com/LeaflowNET/flo-on-desk/releases/tag/v1.0.0)
+[逐个查看全部 66 张动作演示](#动作图鉴) · [单动作播放器](https://github.com/LeaflowNET/flo-on-desk/releases/latest/download/player.html)
+
+## 逐个看动作
+
+下载 [player.html](https://github.com/LeaflowNET/flo-on-desk/releases/latest/download/player.html) 并用浏览器打开。可以单看 2D 或 3D，也可以并排比较。按左右键切换，空格暂停，拖动进度条查看细节。
 
 ## 两个小彩蛋
 
@@ -25,7 +29,7 @@
 
 也可以将 [themes](themes) 下所需的整个文件夹复制到 Windows 的 `%APPDATA%\clawd-on-desk\themes`，然后刷新主题列表。
 
-[下载离线互动预览](https://github.com/LeaflowNET/flo-on-desk/releases/download/v1.1.0/preview.html) 后在浏览器打开，可以切换两种风格，分类查看、放大和重播。预览中的短动作会循环演示，桌宠中的触发由 Clawd 控制。
+[下载离线互动预览](https://github.com/LeaflowNET/flo-on-desk/releases/latest/download/preview.html) 后在浏览器打开，可以切换两种风格，分类查看、放大和重播。预览中的短动作会循环演示，桌宠中的触发由 Clawd 控制。
 
 ## 从待机到思考
 
@@ -98,7 +102,7 @@ Flo 3D 先抬眼，再屈身坐下，脚掌向前慢慢展开。整个过渡约 
 | **思考**<br>进入思考状态。3D 版抬眼、屈身坐稳，接着看向左右气泡。 | ![像素版思考](docs/actions/2d-thinking.gif) | ![立体版思考](docs/actions/3d-thinking.gif) |
 | **打字**<br>一个工作会话。 | ![像素版打字](docs/actions/2d-typing.gif) | ![立体版打字](docs/actions/3d-typing.gif) |
 | **耳机律动**<br>两个工作会话或单个协作代理。 | ![像素版耳机律动](docs/actions/2d-headphones.gif) | ![立体版耳机律动](docs/actions/3d-headphones.gif) |
-| **搭建**<br>三个及以上工作会话。 | ![像素版搭建](docs/actions/2d-building.gif) | ![立体版搭建](docs/actions/3d-building.gif) |
+| **搭建**<br>三个及以上工作会话。Flo 戴上安全帽，低头看准工件再落锤。Flo 戴上安全帽，低头看准工件再落锤。 | ![像素版搭建](docs/actions/2d-building.gif) | ![立体版搭建](docs/actions/3d-building.gif) |
 | **三球杂耍**<br>多个协作代理。 | ![像素版三球杂耍](docs/actions/2d-juggling.gif) | ![立体版三球杂耍](docs/actions/3d-juggling.gif) |
 | **绘制设计**<br>收到设计任务提示。 | ![像素版绘制设计](docs/actions/2d-designing.gif) | ![立体版绘制设计](docs/actions/3d-designing.gif) |
 | **调试检查**<br>收到调试或更新检查提示。 | ![像素版调试检查](docs/actions/2d-debugger.gif) | ![立体版调试检查](docs/actions/3d-debugger.gif) |

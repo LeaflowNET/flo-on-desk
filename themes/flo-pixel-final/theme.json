@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "name": "Flo 2D · Pixel",
   "author": "LeaflowNET",
-  "version": "4.1.0",
-  "description": "新增晒太阳发芽与月夜萤火彩蛋。待机吹泡泡、绕圈眩晕、连戳问号和叹气、打盹气泡、设计与调试。",
+  "version": "4.1.1",
+  "description": "目光跟随工具落点，叶尖绽放或追逐萤火。支持待机、协作、工作与睡眠动画。",
   "customization": {
     "petTint": false
   },
