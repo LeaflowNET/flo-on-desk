@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "name": "Flo 2D · Pixel",
   "author": "LeaflowNET",
-  "version": "4.1.1",
-  "description": "目光跟随工具落点，叶尖绽放或追逐萤火。支持待机、协作、工作与睡眠动画。",
+  "version": "4.1.2",
+  "description": "连续吹出三串泡泡，跟随扫帚左右换边清扫。包含 33 段桌宠动画。",
   "customization": {
     "petTint": false
   },
