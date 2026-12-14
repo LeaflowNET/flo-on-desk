@@ -2,16 +2,18 @@
 
 两款为 [Clawd on Desk](https://github.com/rullerzhou-afk/clawd-on-desk) 制作的 Flo 桌宠皮肤。像素版保留一片叶子的造型，立体版用分层图像表现头部、尾巴和手脚的动作。每款包含 33 段 SVG 动画。
 
-| 皮肤 | 版本 | 下载 |
-| --- | --- | --- |
-| Flo 2D · Pixel | 4.1.1 | [Flo-2D.zip](https://github.com/LeaflowNET/flo-on-desk/releases/latest/download/Flo-2D.zip) |
-| Flo 3D | 4.17.1 | [Flo-3D.zip](https://github.com/LeaflowNET/flo-on-desk/releases/latest/download/Flo-3D.zip) |
+| 皮肤 | 下载 | 动作说明与动图 | 离线预览 |
+| --- | --- | --- | --- |
+| Flo 2D · Pixel 4.1.2 | [2D 安装包](https://github.com/LeaflowNET/flo-on-desk/releases/download/2d-v4.1.2/Flo-2D.zip) | [像素版 33 段](docs/2d.md) | [2D 预览](https://github.com/LeaflowNET/flo-on-desk/releases/download/2d-v4.1.2/Flo-2D-preview.html) |
+| Flo 3D 4.17.2 | [3D 安装包](https://github.com/LeaflowNET/flo-on-desk/releases/download/3d-v4.17.2/Flo-3D.zip) | [立体版 33 段](docs/3d.md) | [3D 预览](https://github.com/LeaflowNET/flo-on-desk/releases/download/3d-v4.17.2/Flo-3D-preview.html) |
 
-[逐个查看全部 66 张动作演示](#动作图鉴) · [单动作播放器](https://github.com/LeaflowNET/flo-on-desk/releases/latest/download/player.html)
+两款独立发布，任选一款即可安装。每份安装包都附有自己的说明和离线预览。
+
+[并排查看全部 66 张动图](#动作图鉴) · [下载双版播放器](https://raw.githubusercontent.com/LeaflowNET/flo-on-desk/main/player.html)
 
 ## 逐个看动作
 
-下载 [player.html](https://github.com/LeaflowNET/flo-on-desk/releases/latest/download/player.html) 并用浏览器打开。可以单看 2D 或 3D，也可以并排比较。按左右键切换，空格暂停，拖动进度条查看细节。
+保存 `player.html` 后用浏览器打开。可以单看 2D 或 3D，也可以并排比较。按左右键切换，空格暂停，拖动进度条查看细节。
 
 ## 两个小彩蛋
 
@@ -42,7 +44,7 @@ Flo 3D 先抬眼，再屈身坐下，脚掌向前慢慢展开。整个过渡约 
 ![从左到右为烦躁、吹泡泡、绘制设计、设计完成。上排为 3D，下排为 2D。](docs/interaction.gif)
 
 - **烦躁**　在普通待机时快速点两三下再停手，有机会出现问号和叹气，也可能向一侧看。四连点会触发另一组反应。
-- **吹泡泡**　空闲时会随机播放，也可能选中阅读、张望或追光。
+- **吹泡泡**　空闲时举起泡泡棒，连续吹出大小不同的泡泡。
 - **绘制设计**　Clawd 收到 `claude-design` 提示时，Flo 会画叶子。
 - **爱心眼**　带设计提示的任务完成时出现。普通任务完成时，Flo 会欢跳。
 
@@ -56,7 +58,7 @@ Flo 3D 先抬眼，再屈身坐下，脚掌向前慢慢展开。整个过渡约 
 
 - 眼睛跟随和绕圈眩晕适用于普通待机。沿同一方向绕眼睛中心两圈，避免中途停顿。
 - 设计、调试、耳机和多任务协作依赖相应的宿主事件。当前皮肤不含迷你模式或螃蟹专用配饰。
-- 形象参考 [Leaflow Flo](https://leaflow.net/mascot/)，交互参考 [Clawd on Desk](https://github.com/rullerzhou-afk/clawd-on-desk)。
+- 形象参考 [Leaflow Flo](https://leaflow.net/zh/mascot/)，交互参考 [Clawd on Desk](https://github.com/rullerzhou-afk/clawd-on-desk)。
 
 
 ## 动作图鉴
@@ -91,7 +93,7 @@ Flo 3D 先抬眼，再屈身坐下，脚掌向前慢慢展开。整个过渡约 
 | **待机跟随**<br>普通待机时移动指针。 | ![像素版待机跟随](docs/actions/2d-idle-follow.gif) | ![立体版待机跟随](docs/actions/3d-idle-follow.gif) |
 | **自由漫步**<br>开启自由漫步后，由 Clawd 安排行走。 | ![像素版自由漫步](docs/actions/2d-roam.gif) | ![立体版自由漫步](docs/actions/3d-roam.gif) |
 | **张望**<br>空闲时随机张望。 | ![像素版张望](docs/actions/2d-idle-look.gif) | ![立体版张望](docs/actions/3d-idle-look.gif) |
-| **吹泡泡**<br>空闲时随机吹泡泡。 | ![像素版吹泡泡](docs/actions/2d-idle-bubble.gif) | ![立体版吹泡泡](docs/actions/3d-idle-bubble.gif) |
+| **吹泡泡**<br>空闲时连吹三串，每串三颗。 | ![像素版吹泡泡](docs/actions/2d-idle-bubble.gif) | ![立体版吹泡泡](docs/actions/3d-idle-bubble.gif) |
 | **看书**<br>空闲时随机看书。 | ![像素版看书](docs/actions/2d-reading.gif) | ![立体版看书](docs/actions/3d-idle-reading.gif) |
 | **追光**<br>空闲时视线追逐光点。 | ![像素版追光](docs/actions/2d-idle-spark.gif) | ![立体版追光](docs/actions/3d-idle-curious-spark.gif) |
 
@@ -106,7 +108,7 @@ Flo 3D 先抬眼，再屈身坐下，脚掌向前慢慢展开。整个过渡约 
 | **三球杂耍**<br>多个协作代理。 | ![像素版三球杂耍](docs/actions/2d-juggling.gif) | ![立体版三球杂耍](docs/actions/3d-juggling.gif) |
 | **绘制设计**<br>收到设计任务提示。 | ![像素版绘制设计](docs/actions/2d-designing.gif) | ![立体版绘制设计](docs/actions/3d-designing.gif) |
 | **调试检查**<br>收到调试或更新检查提示。 | ![像素版调试检查](docs/actions/2d-debugger.gif) | ![立体版调试检查](docs/actions/3d-debugger.gif) |
-| **整理**<br>上下文整理。 | ![像素版整理](docs/actions/2d-sweeping.gif) | ![立体版整理](docs/actions/3d-sweeping.gif) |
+| **整理**<br>上下文整理时先向右再向左扫地，两侧各三下。 | ![像素版整理](docs/actions/2d-sweeping.gif) | ![立体版整理](docs/actions/3d-sweeping.gif) |
 | **搬运**<br>创建工作树。 | ![像素版搬运](docs/actions/2d-carrying.gif) | ![立体版搬运](docs/actions/3d-carrying.gif) |
 
 ### 反馈
