@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "name": "Flo 2D · Pixel",
   "author": "LeaflowNET",
-  "version": "4.1.2",
+  "version": "4.1.3",
   "description": "连续吹出三串泡泡，跟随扫帚左右换边清扫。包含 33 段桌宠动画。",
   "customization": {
     "petTint": false

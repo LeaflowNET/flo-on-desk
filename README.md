@@ -4,7 +4,7 @@
 
 | 皮肤 | 下载 | 动作说明与动图 | 离线预览 |
 | --- | --- | --- | --- |
-| Flo 2D · Pixel 4.1.2 | [2D 安装包](https://github.com/LeaflowNET/flo-on-desk/releases/download/2d-v4.1.2/Flo-2D.zip) | [像素版 33 段](docs/2d.md) | [2D 预览](https://github.com/LeaflowNET/flo-on-desk/releases/download/2d-v4.1.2/Flo-2D-preview.html) |
+| Flo 2D · Pixel 4.1.3 | [2D 安装包](https://github.com/LeaflowNET/flo-on-desk/releases/download/2d-v4.1.3/Flo-2D.zip) | [像素版 33 段](docs/2d.md) | [2D 预览](https://github.com/LeaflowNET/flo-on-desk/releases/download/2d-v4.1.3/Flo-2D-preview.html) |
 | Flo 3D 4.17.2 | [3D 安装包](https://github.com/LeaflowNET/flo-on-desk/releases/download/3d-v4.17.2/Flo-3D.zip) | [立体版 33 段](docs/3d.md) | [3D 预览](https://github.com/LeaflowNET/flo-on-desk/releases/download/3d-v4.17.2/Flo-3D-preview.html) |
 
 两款独立发布，任选一款即可安装。每份安装包都附有自己的说明和离线预览。
@@ -50,7 +50,7 @@ Flo 3D 先抬眼，再屈身坐下，脚掌向前慢慢展开。整个过渡约 
 
 ## 2D 拖拽
 
-![像素版拖拽调整前后对比](docs/drag.gif)
+![像素版拖拽与回摆](docs/drag.gif)
 
 按住并移动鼠标，叶片会眯起眼睛、悬摆，变向时向后回摆。放大预览中的「被提起」卡片，可按住左右拖动体验。单击仍由 Clawd 处理。
 

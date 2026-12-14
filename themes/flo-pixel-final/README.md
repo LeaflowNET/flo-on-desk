@@ -1,10 +1,10 @@
-# Flo 2D · Pixel · 4.1.2
+# Flo 2D · Pixel · 4.1.3
 
 作者与版权所有人 LeaflowNET。使用条款见 [LICENSE](LICENSE)。
 
 将 Flo-2D.zip 导入 Clawd 设置的「主题」，或把 flo-pixel-final 文件夹放在 Windows 的 `%APPDATA%\clawd-on-desk\themes` 下。双击本包中的 `preview.html` 可离线查看。
 
-[在线查看本款全部 33 段动图](https://github.com/LeaflowNET/flo-on-desk/blob/2d-v4.1.2/docs/2d.md) · [Flo 官方设定](https://leaflow.net/zh/mascot/)
+[在线查看本款全部 33 段动图](https://github.com/LeaflowNET/flo-on-desk/blob/2d-v4.1.3/docs/2d.md) · [Flo 官方设定](https://leaflow.net/zh/mascot/)
 
 不含迷你模式与螃蟹专属配饰。部分动作依赖 Clawd 接收的事件、会话状态或用户设置。
 
